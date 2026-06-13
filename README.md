@@ -47,7 +47,7 @@ azure-functions
 azure-cosmos
 
 ### Environment Variables
-"FUNCTIONS_WORKER_RUNTIME": "python",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
     "AzureWebJobsStorage": "UseDevelopmentStorage=true",
     "DATABASE_CONNECTION_STRING": DATABASE_CONNECTION_STRING,
     "DATABASE_NAME":"history_db",
