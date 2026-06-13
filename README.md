@@ -55,4 +55,4 @@ azure-cosmos
 
 ## Linked Repos
 
-Link to the Function Project repository : 
+Link to the Function Project repository : https://github.com/JChen-AC/CST8917_Lab1_Function
